@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emotional Intelligence vs AI - Develop emotional intelligence skills including self-awareness, empathy, and emotional regulation in the age of artificial intelligence">
+    <title>Emotional Intelligence vs AI | PS Chapter 06</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --primary-dark: #1d4ed8;
+            --bg-card: #ffffff;
+            --border-color: #e5e7eb;
+            --text-primary: #1f2937;
+            --text-secondary: #4b5563;
+            --bg-secondary: #f9fafb;
+            --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        }
+
+        .chapter-hero {
+            min-height: 60vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+            color: var(--text-primary);
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .chapter-hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .chapter-hero .chapter-number {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        .chapter-hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1.5rem;
+            color: var(--text-primary);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .chapter-hero p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .chapter-content {
+            padding: 4rem 0;
+        }
+
+        .section-container {
+            margin-bottom: 5rem;
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            font-weight: 700;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            text-align: center;
+            margin-bottom: 3rem;
+            font-style: italic;
+        }
+
+        .intro-section {
+            background: var(--bg-secondary);
+            padding: 3rem;
+            border-radius: 1.5rem;
+            margin-bottom: 4rem;
+            text-align: center;
+        }
+
+        .intro-section p {
+            font-size: 1.25rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .abilities-section {
+            background: var(--bg-secondary);
+            padding: 4rem 0;
+            border-radius: 2rem;
+            margin: 4rem 0;
+        }
+
+        .abilities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .ability-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.25rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            border-left: 5px solid var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .ability-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .ability-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .ability-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .ability-card p {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .skills-section {
+            margin: 4rem 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .skill-card {
+            background: linear-gradient(135deg, white, var(--bg-secondary));
+            padding: 2.5rem;
+            border-radius: 1.25rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            border-left: 5px solid var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .skill-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .skill-number {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: var(--primary-color);
+            color: white;
+            border-radius: 50%;
+            font-weight: 700;
+            font-size: 1.25rem;
+            margin-bottom: 1rem;
+        }
+
+        .skill-card h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            font-weight: 600;
+        }
+
+        .skill-card p {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        .leadership-section {
+            background: var(--bg-secondary);
+            padding: 4rem 0;
+            border-radius: 2rem;
+            margin: 4rem 0;
+        }
+
+        .leadership-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .comparison-section {
+            background: linear-gradient(135deg, var(--bg-secondary), white);
+            padding: 4rem 0;
+            border-radius: 2rem;
+            margin: 4rem 0;
+        }
+
+        .comparison-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .comparison-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.25rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .comparison-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .comparison-card h3 {
+            font-size: 1.75rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .comparison-card .icon {
+            font-size: 2rem;
+        }
+
+        .ai-features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .ai-feature-card {
+            background: var(--bg-secondary);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            border-left: 4px solid var(--primary-color);
+            transition: var(--transition);
+        }
+
+        .ai-feature-card:hover {
+            transform: translateX(5px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .ai-feature-card h4 {
+            font-size: 1.25rem;
+            color: var(--text-primary);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .ai-feature-card p {
+            font-size: 1rem;
+            color: var(--text-secondary);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .leadership-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 1.25rem;
+            box-shadow: var(--shadow-md);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .leadership-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .leadership-card h3 {
+            font-size: 1.75rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            font-weight: 600;
+        }
+
+        .leadership-card p {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .leadership-card ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .leadership-card li {
+            font-size: 1.125rem;
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: 0.75rem;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .leadership-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-color);
+            font-weight: bold;
+            font-size: 1.25rem;
+        }
+
+        .chapter-navigation {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2rem 0;
+            border-top: 1px solid var(--border-color);
+            margin-top: 4rem;
+        }
+
+        .nav-button {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.875rem 1.5rem;
+            background: var(--primary-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            transition: var(--transition);
+        }
+
+        .nav-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .nav-button.secondary {
+            background: transparent;
+            color: var(--primary-color);
+            border: 2px solid var(--primary-color);
+        }
+
+        .nav-button.secondary:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .page-footer {
+            background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .page-footer p {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .footer-copyright {
+            background: var(--bg-secondary);
+            padding: 1.5rem 0;
+            text-align: center;
+            color: var(--text-secondary);
+            font-size: 0.875rem;
+        }
+
+        @media (max-width: 768px) {
+            .chapter-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .chapter-navigation {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-button {
+                width: 100%;
+                justify-content: center;
+            }
+
+            .abilities-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .leadership-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <a href="index.html">Udara</a>
+                    <span class="student-id">SA24610010</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="index.html#home" class="nav-link">Home</a></li>
+                    <li><a href="index.html#about" class="nav-link">About</a></li>
+                    <li><a href="index.html#skills" class="nav-link">Skills</a></li>
+                    <li><a href="index.html#projects" class="nav-link">Projects</a></li>
+                    <li><a href="index.html#education" class="nav-link">Education</a></li>
+                    <li><a href="ps-chapter.html" class="nav-link active">PS Chapter</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Chapter Hero -->
+    <section class="chapter-hero">
+        <div class="container">
+            <div class="chapter-hero-content">
+                <span class="chapter-number">06. Emotional Intelligence vs AI</span>
+                <h1>Emotional Intelligence vs AI</h1>
+                <p>
+                    Develop your emotional intelligence skills to enhance self-awareness, empathy, and leadership capabilities. 
+                    Learn to understand and manage emotions effectively in professional settings, and explore how emotional 
+                    intelligence complements and contrasts with artificial intelligence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter Content -->
+    <section class="chapter-content">
+        <div class="container">
+            <!-- What is Emotional Intelligence? -->
+            <div class="section-container">
+                <h2 class="section-title">What is Emotional Intelligence?</h2>
+                <p class="section-subtitle">Understanding the foundation of emotional intelligence</p>
+                <div class="intro-section">
+                    <p>
+                        Emotional Intelligence is the "ability to monitor one's own and other people's emotions, to discriminate 
+                        between different emotions and label them appropriately, and to use emotional information to guide thinking 
+                        and behavior".
+                    </p>
+                </div>
+            </div>
+
+            <!-- Four Core Abilities of Emotional Intelligence -->
+            <div class="abilities-section">
+                <div class="container">
+                    <h2 class="section-title">Four Core Abilities of Emotional Intelligence</h2>
+                    <p class="section-subtitle">The fundamental components that make up emotional intelligence</p>
+                    <div class="abilities-grid">
+                        <div class="ability-card">
+                            <div class="ability-number">1</div>
+                            <h3>Perceive Emotions</h3>
+                            <p>
+                                Recognize and identify emotions in oneself and others. This includes understanding facial expressions, 
+                                body language, and emotional cues in various situations.
+                            </p>
+                        </div>
+                        <div class="ability-card">
+                            <div class="ability-number">2</div>
+                            <h3>Understanding Emotional Meanings</h3>
+                            <p>
+                                Comprehend the significance and implications of different emotions. Understand how emotions can influence 
+                                thoughts, decisions, and behaviors.
+                            </p>
+                        </div>
+                        <div class="ability-card">
+                            <div class="ability-number">3</div>
+                            <h3>Use Emotions to Facilitate Thinking</h3>
+                            <p>
+                                Leverage emotional information to enhance cognitive processes, problem-solving, and decision-making. 
+                                Use emotions as valuable data for better outcomes.
+                            </p>
+                        </div>
+                        <div class="ability-card">
+                            <div class="ability-number">4</div>
+                            <h3>Managing Emotions</h3>
+                            <p>
+                                Regulate and control emotional responses effectively. Manage both positive and negative emotions to 
+                                maintain emotional balance and professional composure.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Skills to Develop Emotional Intelligence -->
+            <div class="skills-section">
+                <h2 class="section-title">Key Skills to Develop Emotional Intelligence</h2>
+                <p class="section-subtitle">Essential competencies for emotional intelligence development</p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-number">1</div>
+                        <h3>Self-Awareness</h3>
+                        <p>
+                            Understanding your own emotions, strengths, weaknesses, and how they affect your thoughts and behavior. 
+                            Recognize your emotional triggers and patterns.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">2</div>
+                        <h3>Mindfulness</h3>
+                        <p>
+                            Being present and aware of your current emotional state. Practice mindful observation of your thoughts 
+                            and feelings without judgment.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">3</div>
+                        <h3>Motivation</h3>
+                        <p>
+                            Using emotional awareness to drive personal and professional goals. Channel emotions into productive 
+                            energy and maintain enthusiasm for objectives.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">4</div>
+                        <h3>Empathy</h3>
+                        <p>
+                            Understanding and sharing the feelings of others. Recognize and respond appropriately to the emotional 
+                            needs and perspectives of colleagues and clients.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">5</div>
+                        <h3>Social Skills</h3>
+                        <p>
+                            Managing relationships effectively through emotional awareness. Build rapport, communicate clearly, and 
+                            navigate social situations with emotional intelligence.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emotional Intelligence and Leadership -->
+            <div class="leadership-section">
+                <div class="container">
+                    <h2 class="section-title">Emotional Intelligence and Leadership</h2>
+                    <p class="section-subtitle">How emotional intelligence enhances leadership effectiveness</p>
+                    <div class="leadership-grid">
+                        <div class="leadership-card">
+                            <h3>Leading Others</h3>
+                            <p>
+                                The ability to perceive, understand and respond to the personal feelings of others. Effective leaders 
+                                use emotional intelligence to inspire, motivate, and guide their teams toward common goals.
+                            </p>
+                            <ul>
+                                <li>Recognize team members' emotional states</li>
+                                <li>Respond appropriately to concerns and feedback</li>
+                                <li>Create an emotionally supportive work environment</li>
+                                <li>Build trust and psychological safety</li>
+                            </ul>
+                        </div>
+                        <div class="leadership-card">
+                            <h3>Leading Self</h3>
+                            <p>
+                                Recognizing your emotions and acting on them in a reflective and rational manner. Self-leadership 
+                                through emotional intelligence involves managing your own emotional responses and maintaining professional 
+                                composure.
+                            </p>
+                            <ul>
+                                <li>Monitor your emotional reactions</li>
+                                <li>Make decisions based on rational analysis</li>
+                                <li>Maintain emotional balance under pressure</li>
+                                <li>Model emotional intelligence for others</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What is Artificial Intelligence? -->
+            <div class="section-container">
+                <h2 class="section-title">What is Artificial Intelligence (AI)?</h2>
+                <p class="section-subtitle">Understanding the fundamentals of artificial intelligence</p>
+                <div class="intro-section">
+                    <p>
+                        Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed 
+                        to think and learn like humans. AI systems can perform tasks that typically require human intelligence, such as 
+                        visual perception, speech recognition, decision-making, and language translation. AI encompasses machine learning, 
+                        deep learning, natural language processing, computer vision, and robotics.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Types and Applications of AI -->
+            <div class="abilities-section">
+                <div class="container">
+                    <h2 class="section-title">Types and Applications of AI</h2>
+                    <p class="section-subtitle">Understanding the different forms and uses of artificial intelligence</p>
+                    <div class="ai-features-grid">
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-brain" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Machine Learning</h4>
+                            <p>
+                                Algorithms that enable systems to learn and improve from experience without being explicitly programmed. 
+                                Used in recommendation systems, fraud detection, and predictive analytics.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-comments" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Natural Language Processing</h4>
+                            <p>
+                                Enables machines to understand, interpret, and generate human language. Powers chatbots, virtual assistants, 
+                                translation services, and sentiment analysis.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-eye" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Computer Vision</h4>
+                            <p>
+                                Allows machines to interpret and understand visual information from images and videos. Used in facial recognition, 
+                                medical imaging, autonomous vehicles, and quality control.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-robot" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Robotics</h4>
+                            <p>
+                                Integration of AI with physical machines to perform tasks in the physical world. Applications include 
+                                manufacturing automation, healthcare assistance, and service robots.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-network-wired" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Deep Learning</h4>
+                            <p>
+                                Subset of machine learning using neural networks with multiple layers. Powers advanced applications like 
+                                image recognition, speech synthesis, and complex pattern recognition.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-chart-line" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Predictive Analytics</h4>
+                            <p>
+                                Uses AI to analyze historical data and predict future outcomes. Applied in business forecasting, 
+                                risk assessment, and demand planning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI in the Workplace -->
+            <div class="skills-section">
+                <h2 class="section-title">AI in the Modern Workplace</h2>
+                <p class="section-subtitle">How artificial intelligence is transforming professional environments</p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-number">1</div>
+                        <h3>Automation & Efficiency</h3>
+                        <p>
+                            AI automates repetitive tasks, freeing employees to focus on strategic and creative work. Examples include 
+                            data entry automation, email filtering, and workflow optimization.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">2</div>
+                        <h3>Data Analysis & Insights</h3>
+                        <p>
+                            AI processes vast amounts of data to identify patterns, trends, and insights that humans might miss. 
+                            Enables data-driven decision making and predictive business intelligence.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">3</div>
+                        <h3>Customer Service</h3>
+                        <p>
+                            AI-powered chatbots and virtual assistants provide 24/7 customer support, handle routine inquiries, and 
+                            escalate complex issues to human agents when needed.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">4</div>
+                        <h3>Recruitment & HR</h3>
+                        <p>
+                            AI assists in resume screening, candidate matching, and initial assessments. Helps identify the best candidates 
+                            while reducing bias in hiring processes.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">5</div>
+                        <h3>Personalization</h3>
+                        <p>
+                            AI creates personalized experiences for customers and employees through recommendation systems, customized 
+                            learning paths, and tailored content delivery.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">6</div>
+                        <h3>Risk Management</h3>
+                        <p>
+                            AI identifies potential risks and threats through pattern recognition, anomaly detection, and predictive 
+                            modeling, helping organizations prevent problems before they occur.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emotional Intelligence vs AI: Comparison -->
+            <div class="comparison-section">
+                <div class="container">
+                    <h2 class="section-title">Emotional Intelligence vs AI: A Comparative Analysis</h2>
+                    <p class="section-subtitle">Understanding the strengths and limitations of each</p>
+                    <div class="comparison-grid">
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-heart icon" style="color: var(--primary-color);"></i> Emotional Intelligence Strengths</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Genuine Empathy:</strong> True understanding and sharing of human emotions
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Contextual Understanding:</strong> Interprets subtle social cues and cultural nuances
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Ethical Decision-Making:</strong> Considers moral implications and human values
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Creative Problem-Solving:</strong> Thinks outside the box with emotional insight
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Relationship Building:</strong> Forms genuine connections and trust
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Intuition:</strong> Makes decisions based on gut feelings and experience
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-microchip icon" style="color: var(--primary-color);"></i> AI Strengths</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Data Processing:</strong> Analyzes massive datasets instantly
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Consistency:</strong> Performs tasks without fatigue or emotional bias
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Speed & Scale:</strong> Processes information faster than humans
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Pattern Recognition:</strong> Identifies complex patterns in data
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>24/7 Availability:</strong> Works continuously without breaks
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Multitasking:</strong> Handles multiple tasks simultaneously
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Limitations of AI -->
+            <div class="section-container">
+                <h2 class="section-title">Limitations of AI in Emotional Contexts</h2>
+                <p class="section-subtitle">Why human emotional intelligence remains irreplaceable</p>
+                <div class="abilities-grid">
+                    <div class="ability-card">
+                        <div class="ability-number">1</div>
+                        <h3>Lack of True Empathy</h3>
+                        <p>
+                            AI can recognize and mimic emotional responses, but it cannot truly feel or understand emotions. 
+                            It lacks the lived experience and genuine emotional connection that humans possess.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">2</div>
+                        <h3>Contextual Limitations</h3>
+                        <p>
+                            AI struggles with understanding cultural nuances, sarcasm, irony, and context-dependent emotional expressions. 
+                            Human communication is deeply contextual and often ambiguous.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">3</div>
+                        <h3>Ethical Decision-Making</h3>
+                        <p>
+                            AI lacks moral reasoning and cannot make ethical judgments that consider human values, consequences, 
+                            and the complexity of moral dilemmas.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">4</div>
+                        <h3>Creative & Intuitive Thinking</h3>
+                        <p>
+                            While AI can generate content, it cannot replicate human creativity, intuition, and the ability to 
+                            make connections between seemingly unrelated concepts based on emotional understanding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Synergy: Combining EI and AI -->
+            <div class="leadership-section">
+                <div class="container">
+                    <h2 class="section-title">The Synergy: Combining Emotional Intelligence and AI</h2>
+                    <p class="section-subtitle">How emotional intelligence and AI complement each other in the workplace</p>
+                    <div class="leadership-grid">
+                        <div class="leadership-card">
+                            <h3>AI-Enhanced Emotional Intelligence</h3>
+                            <p>
+                                AI tools can help humans develop and practice emotional intelligence by providing feedback, 
+                                analyzing communication patterns, and offering personalized coaching recommendations.
+                            </p>
+                            <ul>
+                                <li>AI-powered emotion recognition in video calls</li>
+                                <li>Sentiment analysis of team communications</li>
+                                <li>Personalized emotional intelligence training programs</li>
+                                <li>Real-time feedback on communication effectiveness</li>
+                                <li>Stress and burnout prediction systems</li>
+                            </ul>
+                        </div>
+                        <div class="leadership-card">
+                            <h3>Human-Guided AI Applications</h3>
+                            <p>
+                                Emotional intelligence ensures AI is used ethically and effectively. Humans provide the emotional 
+                                context, ethical oversight, and relationship management that AI cannot handle.
+                            </p>
+                            <ul>
+                                <li>Human oversight of AI decision-making processes</li>
+                                <li>Emotional context in AI-generated communications</li>
+                                <li>Ethical review of AI recommendations</li>
+                                <li>Building trust when implementing AI solutions</li>
+                                <li>Managing team emotions during AI transitions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future of Work: EI and AI Together -->
+            <div class="section-container">
+                <h2 class="section-title">The Future of Work: Emotional Intelligence and AI Together</h2>
+                <p class="section-subtitle">Preparing for a workplace where both human EI and AI are essential</p>
+                <div class="intro-section">
+                    <p>
+                        The future workplace will require professionals who can seamlessly integrate emotional intelligence with 
+                        AI capabilities. Success will come from leveraging AI for data-driven insights while using emotional 
+                        intelligence for relationship building, ethical decision-making, and creative problem-solving. The most 
+                        valuable professionals will be those who can bridge the gap between human emotions and artificial intelligence, 
+                        using each to enhance the other.
+                    </p>
+                </div>
+                <div class="skills-grid" style="margin-top: 3rem;">
+                    <div class="skill-card">
+                        <div class="skill-number">1</div>
+                        <h3>Develop Your EI Skills</h3>
+                        <p>
+                            Focus on self-awareness, empathy, and emotional regulation. These skills will become increasingly 
+                            valuable as AI handles more technical tasks.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">2</div>
+                        <h3>Understand AI Capabilities</h3>
+                        <p>
+                            Learn how AI works, its applications, and limitations. This knowledge helps you work effectively with 
+                            AI tools and make informed decisions about their use.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">3</div>
+                        <h3>Bridge the Gap</h3>
+                        <p>
+                            Develop skills in translating between human emotional needs and AI capabilities. Become the person 
+                            who can make AI more human-centered and accessible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- What is Artificial Intelligence? -->
+            <div class="section-container">
+                <h2 class="section-title">What is Artificial Intelligence (AI)?</h2>
+                <p class="section-subtitle">Understanding the fundamentals of artificial intelligence</p>
+                <div class="intro-section">
+                    <p>
+                        Artificial Intelligence (AI) refers to the simulation of human intelligence in machines that are programmed 
+                        to think and learn like humans. AI systems can perform tasks that typically require human intelligence, such as 
+                        visual perception, speech recognition, decision-making, and language translation. AI encompasses machine learning, 
+                        deep learning, natural language processing, computer vision, and robotics.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Types and Applications of AI -->
+            <div class="abilities-section">
+                <div class="container">
+                    <h2 class="section-title">Types and Applications of AI</h2>
+                    <p class="section-subtitle">Understanding the different forms and uses of artificial intelligence</p>
+                    <div class="ai-features-grid">
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-brain" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Machine Learning</h4>
+                            <p>
+                                Algorithms that enable systems to learn and improve from experience without being explicitly programmed. 
+                                Used in recommendation systems, fraud detection, and predictive analytics.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-comments" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Natural Language Processing</h4>
+                            <p>
+                                Enables machines to understand, interpret, and generate human language. Powers chatbots, virtual assistants, 
+                                translation services, and sentiment analysis.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-eye" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Computer Vision</h4>
+                            <p>
+                                Allows machines to interpret and understand visual information from images and videos. Used in facial recognition, 
+                                medical imaging, autonomous vehicles, and quality control.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-robot" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Robotics</h4>
+                            <p>
+                                Integration of AI with physical machines to perform tasks in the physical world. Applications include 
+                                manufacturing automation, healthcare assistance, and service robots.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-network-wired" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Deep Learning</h4>
+                            <p>
+                                Subset of machine learning using neural networks with multiple layers. Powers advanced applications like 
+                                image recognition, speech synthesis, and complex pattern recognition.
+                            </p>
+                        </div>
+                        <div class="ai-feature-card">
+                            <h4><i class="fas fa-chart-line" style="color: var(--primary-color); margin-right: 0.5rem;"></i> Predictive Analytics</h4>
+                            <p>
+                                Uses AI to analyze historical data and predict future outcomes. Applied in business forecasting, 
+                                risk assessment, and demand planning.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- AI in the Workplace -->
+            <div class="skills-section">
+                <h2 class="section-title">AI in the Modern Workplace</h2>
+                <p class="section-subtitle">How artificial intelligence is transforming professional environments</p>
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-number">1</div>
+                        <h3>Automation & Efficiency</h3>
+                        <p>
+                            AI automates repetitive tasks, freeing employees to focus on strategic and creative work. Examples include 
+                            data entry automation, email filtering, and workflow optimization.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">2</div>
+                        <h3>Data Analysis & Insights</h3>
+                        <p>
+                            AI processes vast amounts of data to identify patterns, trends, and insights that humans might miss. 
+                            Enables data-driven decision making and predictive business intelligence.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">3</div>
+                        <h3>Customer Service</h3>
+                        <p>
+                            AI-powered chatbots and virtual assistants provide 24/7 customer support, handle routine inquiries, and 
+                            escalate complex issues to human agents when needed.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">4</div>
+                        <h3>Recruitment & HR</h3>
+                        <p>
+                            AI assists in resume screening, candidate matching, and initial assessments. Helps identify the best candidates 
+                            while reducing bias in hiring processes.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">5</div>
+                        <h3>Personalization</h3>
+                        <p>
+                            AI creates personalized experiences for customers and employees through recommendation systems, customized 
+                            learning paths, and tailored content delivery.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">6</div>
+                        <h3>Risk Management</h3>
+                        <p>
+                            AI identifies potential risks and threats through pattern recognition, anomaly detection, and predictive 
+                            modeling, helping organizations prevent problems before they occur.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Emotional Intelligence vs AI: Comparison -->
+            <div class="comparison-section">
+                <div class="container">
+                    <h2 class="section-title">Emotional Intelligence vs AI: A Comparative Analysis</h2>
+                    <p class="section-subtitle">Understanding the strengths and limitations of each</p>
+                    <div class="comparison-grid">
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-heart icon" style="color: var(--primary-color);"></i> Emotional Intelligence Strengths</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Genuine Empathy:</strong> True understanding and sharing of human emotions
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Contextual Understanding:</strong> Interprets subtle social cues and cultural nuances
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Ethical Decision-Making:</strong> Considers moral implications and human values
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Creative Problem-Solving:</strong> Thinks outside the box with emotional insight
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Relationship Building:</strong> Forms genuine connections and trust
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Intuition:</strong> Makes decisions based on gut feelings and experience
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="comparison-card">
+                            <h3><i class="fas fa-microchip icon" style="color: var(--primary-color);"></i> AI Strengths</h3>
+                            <ul style="list-style: none; padding: 0; margin: 0;">
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Data Processing:</strong> Analyzes massive datasets instantly
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Consistency:</strong> Performs tasks without fatigue or emotional bias
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Speed & Scale:</strong> Processes information faster than humans
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Pattern Recognition:</strong> Identifies complex patterns in data
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>24/7 Availability:</strong> Works continuously without breaks
+                                </li>
+                                <li style="padding-left: 1.5rem; margin-bottom: 1rem; position: relative;">
+                                    <span style="position: absolute; left: 0; color: var(--primary-color); font-weight: bold;">✓</span>
+                                    <strong>Multitasking:</strong> Handles multiple tasks simultaneously
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Limitations of AI -->
+            <div class="section-container">
+                <h2 class="section-title">Limitations of AI in Emotional Contexts</h2>
+                <p class="section-subtitle">Why human emotional intelligence remains irreplaceable</p>
+                <div class="abilities-grid">
+                    <div class="ability-card">
+                        <div class="ability-number">1</div>
+                        <h3>Lack of True Empathy</h3>
+                        <p>
+                            AI can recognize and mimic emotional responses, but it cannot truly feel or understand emotions. 
+                            It lacks the lived experience and genuine emotional connection that humans possess.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">2</div>
+                        <h3>Contextual Limitations</h3>
+                        <p>
+                            AI struggles with understanding cultural nuances, sarcasm, irony, and context-dependent emotional expressions. 
+                            Human communication is deeply contextual and often ambiguous.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">3</div>
+                        <h3>Ethical Decision-Making</h3>
+                        <p>
+                            AI lacks moral reasoning and cannot make ethical judgments that consider human values, consequences, 
+                            and the complexity of moral dilemmas.
+                        </p>
+                    </div>
+                    <div class="ability-card">
+                        <div class="ability-number">4</div>
+                        <h3>Creative & Intuitive Thinking</h3>
+                        <p>
+                            While AI can generate content, it cannot replicate human creativity, intuition, and the ability to 
+                            make connections between seemingly unrelated concepts based on emotional understanding.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Synergy: Combining EI and AI -->
+            <div class="leadership-section">
+                <div class="container">
+                    <h2 class="section-title">The Synergy: Combining Emotional Intelligence and AI</h2>
+                    <p class="section-subtitle">How emotional intelligence and AI complement each other in the workplace</p>
+                    <div class="leadership-grid">
+                        <div class="leadership-card">
+                            <h3>AI-Enhanced Emotional Intelligence</h3>
+                            <p>
+                                AI tools can help humans develop and practice emotional intelligence by providing feedback, 
+                                analyzing communication patterns, and offering personalized coaching recommendations.
+                            </p>
+                            <ul>
+                                <li>AI-powered emotion recognition in video calls</li>
+                                <li>Sentiment analysis of team communications</li>
+                                <li>Personalized emotional intelligence training programs</li>
+                                <li>Real-time feedback on communication effectiveness</li>
+                                <li>Stress and burnout prediction systems</li>
+                            </ul>
+                        </div>
+                        <div class="leadership-card">
+                            <h3>Human-Guided AI Applications</h3>
+                            <p>
+                                Emotional intelligence ensures AI is used ethically and effectively. Humans provide the emotional 
+                                context, ethical oversight, and relationship management that AI cannot handle.
+                            </p>
+                            <ul>
+                                <li>Human oversight of AI decision-making processes</li>
+                                <li>Emotional context in AI-generated communications</li>
+                                <li>Ethical review of AI recommendations</li>
+                                <li>Building trust when implementing AI solutions</li>
+                                <li>Managing team emotions during AI transitions</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Future of Work: EI and AI Together -->
+            <div class="section-container">
+                <h2 class="section-title">The Future of Work: Emotional Intelligence and AI Together</h2>
+                <p class="section-subtitle">Preparing for a workplace where both human EI and AI are essential</p>
+                <div class="intro-section">
+                    <p>
+                        The future workplace will require professionals who can seamlessly integrate emotional intelligence with 
+                        AI capabilities. Success will come from leveraging AI for data-driven insights while using emotional 
+                        intelligence for relationship building, ethical decision-making, and creative problem-solving. The most 
+                        valuable professionals will be those who can bridge the gap between human emotions and artificial intelligence, 
+                        using each to enhance the other.
+                    </p>
+                </div>
+                <div class="skills-grid" style="margin-top: 3rem;">
+                    <div class="skill-card">
+                        <div class="skill-number">1</div>
+                        <h3>Develop Your EI Skills</h3>
+                        <p>
+                            Focus on self-awareness, empathy, and emotional regulation. These skills will become increasingly 
+                            valuable as AI handles more technical tasks.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">2</div>
+                        <h3>Understand AI Capabilities</h3>
+                        <p>
+                            Learn how AI works, its applications, and limitations. This knowledge helps you work effectively with 
+                            AI tools and make informed decisions about their use.
+                        </p>
+                    </div>
+                    <div class="skill-card">
+                        <div class="skill-number">3</div>
+                        <h3>Bridge the Gap</h3>
+                        <p>
+                            Develop skills in translating between human emotional needs and AI capabilities. Become the person 
+                            who can make AI more human-centered and accessible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="chapter-navigation">
+                <a href="ps-06-telephone-etiquettes.html" class="nav-button secondary">
+                    <i class="fas fa-arrow-left"></i> Previous: Telephone & Dining Etiquette
+                </a>
+                <a href="ps-09-english-day.html" class="nav-button">
+                    Next: English Day <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page Footer -->
+    <footer class="page-footer">
+        <div class="container">
+            <p>Professional Skills Development - Building Tomorrow's Leaders</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.9;">&copy; 2025 Udara Shehan. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
